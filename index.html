@@ -1,20 +1,13 @@
 
-<!DOCTYPE index.html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BHARATH K | Portfolio</title>
-<p>BGS College of Engineering and Technology, Bengaluru</p>
-<p>Department: Information Science and Engineering</p>
+<title>Bharath | Portfolio</title>
 
 <style>
-* {.profile-img {
-    width: 250px;
-    height: 250px;
-    border-radius: 50%;
-    object-fit: cover;
-{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -41,7 +34,7 @@ header {
 
 .logo {
     color: #00d9ff;
-    font-size: 23px;
+    font-size: 25px;
     font-weight: bold;
 }
 
@@ -66,11 +59,12 @@ section {
     align-items: center;
     justify-content: space-between;
     gap: 35px;
+    flex-wrap: wrap;
 }
 
 .home h1 {
     font-size: 48px;
-    margin: 10px 0;
+    line-height: 1.3;
 }
 
 .home h1 span {
@@ -78,42 +72,53 @@ section {
 }
 
 .home p {
-    color: #b9c5d6;
-    max-width: 550px;
+    margin: 15px 0;
 }
 
-.profile {
+.profile-img {
     width: 250px;
     height: 250px;
     border-radius: 50%;
-    border: 5px solid #00d9ff;
     object-fit: cover;
+    border: 4px solid #00d9ff;
 }
 
 .btn {
     display: inline-block;
     background: #00d9ff;
-    color: #06101b;
-    padding: 11px 22px;
+    color: #080d19;
+    padding: 12px 25px;
     border-radius: 25px;
     text-decoration: none;
-    margin-top: 20px;
     font-weight: bold;
+    margin-top: 15px;
+}
+
+.btn:hover {
+    background: white;
 }
 
 .heading {
+    font-size: 35px;
+    margin-bottom: 25px;
+}
+
+.heading span {
     color: #00d9ff;
-    text-align: center;
-    font-size: 32px;
-    margin-bottom: 30px;
 }
 
 .card {
-    background: #111d30;
+    background: #101a2c;
     padding: 25px;
-    border-radius: 14px;
+    border-radius: 12px;
     margin: 15px 0;
-    border: 1px solid #25364e;
+    border: 1px solid #263750;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #00d9ff;
 }
 
 .card h3 {
@@ -124,14 +129,7 @@ section {
 .grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 20px;
-}
-
-.skill {
-    background: #172840;
-    padding: 14px;
-    border-radius: 8px;
-    text-align: center;
+    gap: 15px;
 }
 
 a {
@@ -139,23 +137,23 @@ a {
 }
 
 footer {
-    text-align: center;
     background: #101a2c;
+    text-align: center;
     padding: 25px;
-    color: #b9c5d6;
+    color: #aaa;
 }
 
 @media(max-width: 700px) {
     header {
         flex-direction: column;
-        gap: 10px;
+        gap: 12px;
     }
 
     nav {
         display: flex;
         flex-wrap: wrap;
         justify-content: center;
-        gap: 10px;
+        gap: 12px;
     }
 
     nav a {
@@ -163,18 +161,17 @@ footer {
     }
 
     .home {
-        flex-direction: column-reverse;
+        justify-content: center;
         text-align: center;
-        padding-top: 55px;
     }
 
     .home h1 {
-        font-size: 34px;
+        font-size: 36px;
     }
 
-    .profile {
-        width: 190px;
-        height: 190px;
+    .profile-img {
+        width: 200px;
+        height: 200px;
     }
 }
 </style>
@@ -183,113 +180,223 @@ footer {
 <body>
 
 <header>
-    <div class="logo">BHARATH K.</div>
+    <div class="logo">B.</div>
     <nav>
         <a href="#home">Home</a>
         <a href="#about">About</a>
         <a href="#education">Education</a>
         <a href="#skills">Skills</a>
-        <a href="#sports">Sports</a>
         <a href="#projects">Projects</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#hobbies">Hobbies</a>
         <a href="#contact">Contact</a>
     </nav>
 </header>
 
+<!-- HOME -->
 <section class="home" id="home">
+
     <div>
-        <p>Hello, Welcome to my Portfolio</p>
-        <h1>I'm <span>BHARATH K</span></h1>
-        <h3>Engineering Student</h3>
+        <p>WELCOME TO MY PORTFOLIO</p>
+
+        <h1>Hello, I'm<br>
+        <span>Bharath</span></h1>
+
+        <h3>Engineering Student | Information Science</h3>
+
         <p>
-            I am an enthusiastic engineering student
-            passionate about learning new technologies,
-            developing skills and participating in sports.
+        Exploring technology, learning programming,
+        discovering artificial intelligence and turning
+        creative ideas into reality.
         </p>
-        <a href="#about" class="btn">Explore My Profile</a>
+
+        <a href="#about" class="btn">EXPLORE PORTFOLIO</a>
     </div>
 
-    <img src="BHARATH%20K%20(1).JPEG"
-     alt="Bharath K"
-     class="profile-img">
+    <img src="profile.jpg"
+         alt="Bharath Profile Photo"
+         class="profile-img">
 
+</section>
+
+<!-- ABOUT -->
 <section id="about">
-    <h2 class="heading">About Me</h2>
+    <h2 class="heading">About <span>Me</span></h2>
+
     <div class="card">
         <p>
-            Hello! I am Bharath K, an engineering student.
-            I am interested in technology, learning new skills
-            and improving my knowledge. I also enjoy playing
-            Volleyball and Cricket. I believe in teamwork,
-            dedication and continuous improvement.
+        Hello! I'm <b>Bharath</b>, a First-Year
+        Information Science and Engineering student.
+
+        I enjoy creating modern websites, learning Python,
+        exploring AI and building innovative projects.
+
+        My goal is to become a skilled Software Engineer.
         </p>
     </div>
 </section>
 
+<!-- EDUCATION -->
 <section id="education">
-    <h2 class="heading">Education</h2>
+    <h2 class="heading">My <span>Education</span></h2>
+
     <div class="card">
-        <h3>Engineering</h3>
-        <p>Currently pursuing 1st Year Engineering.</p>
-        <p>College: Add your college name here.</p>
+        <h3>CURRENTLY PURSUING</h3>
+        <h2>BGS College of Engineering and Technology</h2>
+
+        <p>Location: Mahalaxmipuram, Bengaluru</p>
+        <p>Course: Information Science and Technology</p>
+        <p>Year: 1st Year</p>
     </div>
 </section>
 
+<!-- SKILLS -->
 <section id="skills">
-    <h2 class="heading">My Skills</h2>
+    <h2 class="heading">My <span>Skills</span></h2>
+
     <div class="grid">
-        <div class="skill">Python Programming</div>
-        <div class="skill">HTML</div>
-        <div class="skill">CSS</div>
-        <div class="skill">Communication</div>
-        <div class="skill">Teamwork</div>
-        <div class="skill">Problem Solving</div>
+
+        <div class="card">
+            <h3>Programming</h3>
+            <p>Python</p>
+            <p>HTML & CSS</p>
+            <p>C Programming</p>
+        </div>
+
+        <div class="card">
+            <h3>Technology</h3>
+            <p>Artificial Intelligence</p>
+            <p>Web Development</p>
+            <p>ESP32 & IoT</p>
+        </div>
+
+        <div class="card">
+            <h3>Personal Skills</h3>
+            <p>Problem Solving</p>
+            <p>Creative Thinking</p>
+            <p>Continuous Learning</p>
+        </div>
+
     </div>
 </section>
 
-<section id="sports">
-    <h2 class="heading">Sports & Achievements</h2>
-    <div class="grid">
-        <div class="card">
-            <h3>Volleyball</h3>
-            <p>Intercollege Winner</p>
-        </div>
-        <div class="card">
-            <h3>Cricket</h3>
-            <p>Intercollege Winner</p>
-        </div>
-        <div class="card">
-            <h3>Sporting Activities</h3>
-            <p>Passionate about sports, teamwork and discipline.</p>
-        </div>
-    </div>
-</section>
-
+<!-- PROJECTS -->
 <section id="projects">
-    <h2 class="heading">My Projects</h2>
-    <div class="card">
-        <h3>My Portfolio Website</h3>
-        <p>A personal website created using HTML and CSS.</p>
+    <h2 class="heading">Selected <span>Projects</span></h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>PROJECT 01</h3>
+            <h2>Personal Portfolio</h2>
+            <p>
+            A personal website showcasing my education,
+            skills and engineering journey.
+            </p>
+            <p>HTML / CSS / GITHUB</p>
+        </div>
+
+        <div class="card">
+            <h3>PROJECT 02</h3>
+            <h2>ESP32 Smart Projects</h2>
+            <p>
+            Exploring IoT development using ESP32,
+            electronics and sensor-based systems.
+            </p>
+            <p>ESP32 / IOT / ELECTRONICS</p>
+        </div>
+
+        <div class="card">
+            <h3>PROJECT 03</h3>
+            <h2>Python Mini Projects</h2>
+            <p>
+            Beginner applications and programming
+            exercises developed while learning Python.
+            </p>
+            <p>PYTHON / PROGRAMMING</p>
+        </div>
+
     </div>
 </section>
 
-<section id="contact">
-    <h2 class="heading">Contact Me</h2>
+<!-- CERTIFICATES -->
+<section id="certificates">
+    <h2 class="heading">
+        Certificates & <span>Achievements</span>
+    </h2>
+
     <div class="card">
-        <p>Email:
-            <a href="mailto:bharathk2262007@gmail.com">
-            bharathk2262007@gmail.com</a>
+        <h3>Certificates</h3>
+        <p>
+        Certifications and academic achievements
+        will be displayed here.
         </p>
-        <p>GitHub:
-            <a href="https://github.com/BHARATH22-ui"
-            target="_blank">Visit My GitHub</a>
+    </div>
+
+    <div class="card">
+        <h3>Sports Achievement</h3>
+        <p>Cricket and Volleyball - Intercollege Level Winner.</p>
+    </div>
+</section>
+
+<!-- HOBBIES -->
+<section id="hobbies">
+    <h2 class="heading">My <span>Interests</span></h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Technology</h3>
+            <p>Exploring new technologies and innovation.</p>
+        </div>
+
+        <div class="card">
+            <h3>Learning</h3>
+            <p>Discovering new skills and improving knowledge.</p>
+        </div>
+
+        <div class="card">
+            <h3>Sports</h3>
+            <p>Cricket and Volleyball.</p>
+            <p>Intercollege Level Winner.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2 class="heading">Let's <span>Connect</span></h2>
+
+    <div class="card">
+        <p>Feel free to connect with me.</p>
+
+        <h3>Email</h3>
+        <p>
+        <a href="mailto:bharathk2262007@gmail.com">
+        bharathk2262007@gmail.com
+        </a>
         </p>
+
+        <h3>GitHub</h3>
+        <p>
+        <a href="https://github.com/BHARATH22-ui"
+           target="_blank">
+        github.com/BHARATH22-ui
+        </a>
+        </p>
+
+        <h3>Location</h3>
+        <p>Mahalaxmipuram, Bengaluru, Karnataka, India</p>
     </div>
 </section>
 
 <footer>
-    <p>© 2026 BHARATH K. All Rights Reserved.</p>
-    <p>Designed with passion and dedication.</p>
+    <h3>B.</h3>
+    DESIGNED WITH SIMPLICITY AND PURPOSE.
+    <p>© 2026 BHARATH. ALL RIGHTS RESERVED.</p>
 </footer>
 
 </body>
 </html>
+
